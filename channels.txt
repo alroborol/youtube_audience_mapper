@@ -1,0 +1,68 @@
+# ── Tech / AI ──────────────────────────────────────────────────────────────────
+@lexfridman
+@mkbhd
+@fireship
+@TwoMinutePapers
+@YannicKilcher
+@AndrejKarpathy
+@ArvinAsh
+@aiexplained
+
+# ── Finance / Investing ────────────────────────────────────────────────────────
+@GrahamStephan
+@AndreiJikh
+@MeetKevin
+@charliebilello
+@PatrickBoyleOnFinance
+@ThePlainBagel
+@BenFelixCSI
+
+# ── Startups / Business ────────────────────────────────────────────────────────
+@ycombinator
+@TechLeadChannel
+@GaryVee
+@daltonandmichael
+@Slidebean
+
+# ── Conservative / Political ──────────────────────────────────────────────────
+@BenShapiro
+@PragerU
+@JordanBPeterson
+@TuckerCarlson
+@TimPool
+
+# ── Progressive / Social ──────────────────────────────────────────────────────
+@LastWeekTonight
+@vaush
+@HBomberguy
+@PhilosophyTube
+@ContraPoints
+
+# ── Science / Evidence-based ──────────────────────────────────────────────────
+@Kurzgesagt
+@veritasium
+@3blue1brown
+@SciShow
+@Numberphile
+@CGPGrey
+
+# ── Lifestyle / Self-Improvement ─────────────────────────────────────────────
+@aliabdaal
+@ThomasFrank
+@AndrewHuberman
+@HubermanLab
+@mattdavella
+@JohnnyHarris
+
+# ── News / Current Events ────────────────────────────────────────────────────
+@vox
+@theatlantic
+@wsj
+@nytimes
+@Bloomberg
+@CNBC
+
+# ── Crypto / Web3 ─────────────────────────────────────────────────────────────
+@Bankless
+@coinbureau
+@InvestAnswers
